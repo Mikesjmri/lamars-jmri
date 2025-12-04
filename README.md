@@ -1,3 +1,3 @@
 # lamars-jmri
 
-Hello world
+Hello Mars
